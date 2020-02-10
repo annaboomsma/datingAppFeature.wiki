@@ -1,2 +1,3 @@
-# Artikel 1
-## bla bla bla
+# Aantekeningen van gelezen artikelen
+## Artikel 1
+### Titel van artikel
