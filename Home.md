@@ -1,1 +1,18 @@
 Welcome to the datingAppFeature wiki!
+
+## First week:
+### Javascript bootcamp
+* Lessons
+* Articles
+* Practises
+
+## Second week:
+### Back-end
+* In class
+* HOMEWORK
+### Front-end
+* In class - Breakdown and Workload
+* Articles - Chapters 13 and 14
+* Exercise - Elements by tag name
+
+## third week:
