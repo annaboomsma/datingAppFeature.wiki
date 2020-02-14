@@ -2,8 +2,17 @@
 To get a better idea of the dating app world I did a benchmark research. I installed multiple dating apps to see what their filter options were.
 
 ## Tinder
+Tinder is a really simple dating app. You could meet anyone because everyone who's older than eighteen can join. The filter options are also really simple. The filter options are:
+* Age
+* Distance
+* Gender
 
-## Bumble
+## Badoo
+Badoo has a lot of filter options. When you open the app for the first time you get an option to tell them what you're looking for, you can tell them if you want to find a serious relationship or just something casual. You can also filter on the basic things like gender, age and distance. But you can also filter on interests.  
 
 ## Happn
+Happn has a different way of filtering. When you open the app for the first time you are asked a few questions about yourself like "What are you looking for" or "What type of chef are you" Happn will then find the people who are most compatible. Later in the app you can also filter the basic things like gender and age.
+
+## Bumble
+On bumble you can filter in two ways. You can filter the basic things like gender, age and distance but you can also select extra filters. These are very specific like hight, star sign and if they have pets. You can also answer these questions yourself so if others use that filter they can find you.
 
