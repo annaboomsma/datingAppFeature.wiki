@@ -15,4 +15,9 @@ Welcome to the datingAppFeature wiki!
 * Articles - Chapters 13 and 14
 * Exercise - Elements by tag name
 
+### Project-tech
+* Research
+* Moodboard
+* Styleguide
+
 ## third week:
