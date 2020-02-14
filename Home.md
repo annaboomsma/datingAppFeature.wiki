@@ -15,7 +15,7 @@ Welcome to the datingAppFeature wiki!
 * Articles - Chapters 13 and 14
 * Exercise - Elements by tag name
 
-![foto](https://github.com/annaboomsma/datingAppFeature/documentatie/images/IMG_0599.PNG)
+![foto](https://github.com/annaboomsma/datingAppFeature/documentatie/images/IMG_0595.jpg)
 
 ### Project-tech
 * Jobstories
