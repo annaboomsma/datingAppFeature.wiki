@@ -15,6 +15,9 @@ Badoo has a lot of filter options. When you open the app for the first time you 
 
 ## Happn
 Happn has a different way of filtering. When you open the app for the first time you are asked a few questions about yourself like "What are you looking for" or "What type of chef are you" Happn will then find the people who are most compatible. Later in the app you can also filter the basic things like gender and age.
+![happn1](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/IMG_0600.PNG)
+![happn2](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/IMG_0601.PNG)
+![happn3](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/IMG_0602.PNG)
 
 ## Bumble
 On bumble you can filter in two ways. You can filter the basic things like gender, age and distance but you can also select extra filters. These are very specific like hight, star sign and if they have pets. You can also answer these questions yourself so if others use that filter they can find you.
