@@ -16,6 +16,7 @@ Welcome to the datingAppFeature wiki!
 * Exercise - Elements by tag name
 
 ### Project-tech
+* Jobstories
 * Research
 * Moodboard
 * Styleguide
