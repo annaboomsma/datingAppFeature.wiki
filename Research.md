@@ -6,11 +6,12 @@ Tinder is a really simple dating app. You could meet anyone because everyone who
 * Age
 * Distance
 * Gender
-
 ![tinder filter](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/IMG_0595.jpg)
 
 ## Badoo
 Badoo has a lot of filter options. When you open the app for the first time you get an option to tell them what you're looking for, you can tell them if you want to find a serious relationship or just something casual. You can also filter on the basic things like gender, age and distance. But you can also filter on interests.  
+![badoo1](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/IMG_0598.PNG)
+![badoo2](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/IMG_0599.PNG)
 
 ## Happn
 Happn has a different way of filtering. When you open the app for the first time you are asked a few questions about yourself like "What are you looking for" or "What type of chef are you" Happn will then find the people who are most compatible. Later in the app you can also filter the basic things like gender and age.
