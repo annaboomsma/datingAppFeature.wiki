@@ -14,7 +14,7 @@ Welcome to the datingAppFeature wiki!
 * In class - Breakdown and Workload
 * Articles - Chapters 13 and 14
 * Exercise - Elements by tag name
-
+![foto](documentatie/images/IMG_0599.PNG)
 ### Project-tech
 * Jobstories
 * Research
