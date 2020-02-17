@@ -19,7 +19,7 @@ Welcome to the datingAppFeature wiki!
 ### Project-tech
 * Jobstories
 * Research
-* Moodboard
-* Styleguide
+* [Moodboard](https://github.com/annaboomsma/datingAppFeature/wiki/Moodboard---Style-guide)
+* [Styleguide](https://github.com/annaboomsma/datingAppFeature/wiki/Moodboard---Style-guide)
 
 ## third week:
