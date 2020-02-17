@@ -23,3 +23,9 @@ Welcome to the datingAppFeature wiki!
 * [Styleguide](https://github.com/annaboomsma/datingAppFeature/wiki/Moodboard---Style-guide)
 
 ## third week:
+### Project-tech
+* Wireframe
+* Wireflow/sitemap
+* Static site
+
+
