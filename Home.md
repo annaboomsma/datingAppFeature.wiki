@@ -17,7 +17,7 @@ Welcome to the datingAppFeature wiki!
 
 
 ### Project-tech
-* Jobstories
+* [Jobstories](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end)
 * [Research](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
 * [Moodboard](https://github.com/annaboomsma/datingAppFeature/wiki/Moodboard---Style-guide)
 * [Styleguide](https://github.com/annaboomsma/datingAppFeature/wiki/Moodboard---Style-guide)
