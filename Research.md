@@ -26,7 +26,7 @@ On bumble you can filter in two ways. You can filter the basic things like gende
 
 # Code principles research
 ## Html
-1. Keep your Css and Javascript external
+1. Keep your Css and Javascript external.
 If you keep your Css and Javascript external you can apply the codes to multiple pages. 
 
 ## Css
