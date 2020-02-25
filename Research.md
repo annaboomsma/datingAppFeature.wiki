@@ -23,3 +23,14 @@ Happn has a different way of filtering. When you open the app for the first time
 On bumble you can filter in two ways. You can filter the basic things like gender, age and distance but you can also select extra filters. These are very specific like hight, star sign and if they have pets. You can also answer these questions yourself so if others use that filter they can find you.
 ![bumble1](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/IMG_0607.PNG)
 ![bumble2](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/IMG_0608.PNG)
+
+# Code principles research
+## Html
+
+## Css
+
+
+## Javascript
+
+
+
