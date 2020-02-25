@@ -36,7 +36,7 @@ On bumble you can filter in two ways. You can filter the basic things like gende
 ## Javascript
 1. **A function has one purpose.** You don't want a function to have multiple things to do. Because if that function breaks the whole code will break because everything is in one function. Also if you want to change something in your code later on it will be easier to find the thing you want to change. So give a function one purpose it will make your code easier to read and it prevents big bugs in your code.
 2. **Naming elements.** Give elements names that give meaning to the element. This makes it easier for you to read but it makes it easier for others to. 
-3. **Use a logical order.** 
+3. **Use a logical order.** Javascript reads 
 
 
 
