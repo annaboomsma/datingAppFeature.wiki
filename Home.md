@@ -32,5 +32,6 @@ Welcome to the datingAppFeature wiki!
 * Artikelen
 * Progressive enhancement
 * Progressive disclosure
+* [Code principles research](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
 * Codeplan
 
