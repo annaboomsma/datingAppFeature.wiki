@@ -26,14 +26,17 @@ On bumble you can filter in two ways. You can filter the basic things like gende
 
 # Code principles research
 ## Html
-1. Keep your Css and Javascript external.
-If you keep your Css and Javascript external you can apply the codes to multiple pages. 
+1. **Keep your Css and Javascript external.** If you keep your Css and Javascript external you can apply the codes to multiple pages. 
+2. **Use whitespace and enters.** To make your code easier to read place elements on different levels and when you nest elements use tabs to create a look of nesting. This way your code won't look confusing and you know what element contains what elements.
+3. **Always use a header, main and footer.**  This prevents using unnecessary div's but is also give's structure to your code.
 
 ## Css
-
+1. 
 
 ## Javascript
-1. A function has one purpose 
+1. **A function has one purpose.** You don't want a function to have multiple things to do. Because if that function breaks the whole code will break because everything is in one function. Also if you want to change something in your code later on it will be easier to find the thing you want to change. So give a function one purpose it will make your code easier to read and it prevents big bugs in your code.
+2. **Naming elements.** Give elements names that give meaning to the element. This makes it easier for you to read but it makes it easier for others to. 
+3. **Use a logical order.** 
 
 
 
