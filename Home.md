@@ -28,4 +28,9 @@ Welcome to the datingAppFeature wiki!
 * Wireflow/sitemap
 * Static site
 
+### Front-end
+* Artikelen
+* Progressive enhancement
+* Progressive disclosure
+* Codeplan
 
