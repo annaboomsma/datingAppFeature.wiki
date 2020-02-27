@@ -28,11 +28,11 @@ On bumble you can filter in two ways. You can filter the basic things like gende
 ## Html
 1. **Keep your Css and Javascript external.** If you keep your Css and Javascript external you can apply the codes to multiple pages. 
 2. **Use whitespace and enters.** To make your code easier to read place elements on different levels and when you nest elements use tabs to create a look of nesting. This way your code won't look confusing and you know what element contains what elements.
-3. **Always use a header, main and footer.**  This prevents using unnecessary div's but is also give's structure to your code.
+3. **Always use a header, main and footer.**  This prevents using unnecessary div's but is also gives structure to your code.
 
 ## Css
-1. **Be consistent. ** If you use a certain way to give an element styling use this way on every element. 
-2. **Short and power full. ** Don't use unnecessary lines of code. Make the code as short as possible. 
+1. **Be consistent.**  If you use a certain way to give an element styling use this way on every element. 
+2. **Short and power full.**  Don't use unnecessary lines of code. Make the code as short as possible. 
 3. **Make comments** To make your code easy to read by adding comments like: "this section is for the header". This way other people who read your code can understand what you're writing but it's also better for yourself as it can get very confusing writing or changing so many lines of code.
 
 ## Javascript
