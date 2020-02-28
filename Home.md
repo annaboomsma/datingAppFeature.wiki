@@ -27,6 +27,7 @@ Welcome to the datingAppFeature wiki!
 * Wireframe
 * Wireflow/sitemap
 * Static site
+* Linters
 
 ### Front-end
 * Artikelen
