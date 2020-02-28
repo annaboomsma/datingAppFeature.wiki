@@ -40,5 +40,25 @@ On bumble you can filter in two ways. You can filter the basic things like gende
 2. **Naming elements.** Give elements names that give meaning to the element. This makes it easier for you to read but it makes it easier for others to. 
 3. **Use a logical order.** Javascript reads your code in order make sure the code you write your code in the same order so it's not confusing.
 
+# Linters research
+## What are linters?
+You can use linters to increase your code's quality. They can detect potential bugs or code that is difficult to maintain. So linters check your code so you won't make mistakes in the way of writing codes. 
+
+## What linters are there?
+There are quite a lot of linters to choose from. They all have different pro's and cons. Some are really strict in what you can and can't change in the settings but others are really flexible.
+A few linters:
+* EsLint
+* JsHint
+* Jscs
+* JsLint
+* Validator pro
+The most used linter is EsLint.
+
+## How to use linters?
+You have to install linters. ........
+
+
+
+
 
 
