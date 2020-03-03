@@ -34,7 +34,7 @@ Welcome to the datingAppFeature wiki!
 * [Progressive enhancement](https://github.com/annaboomsma/datingAppFeature/wiki/Explained)
 * [Progressive disclosure ](https://github.com/annaboomsma/datingAppFeature/wiki/Explained)
 * [Code principles research](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
-* Codeplan
+* [Codeplan](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end)
 
 ### Back-end
 * In class
