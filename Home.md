@@ -11,7 +11,7 @@ Welcome to the datingAppFeature wiki!
 * In class
 * HOMEWORK
 ### Front-end
-* In class - Breakdown and Workload
+* [In class - Breakdown and Workload](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end)
 * Articles - Chapters 13 and 14
 * Exercise - Elements by tag name
 
