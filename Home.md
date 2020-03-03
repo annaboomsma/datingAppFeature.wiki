@@ -24,8 +24,8 @@ Welcome to the datingAppFeature wiki!
 
 ## Third week:
 ### Project-tech
-* Wireframe
-* Wireflow/sitemap
+* [Wireframe](https://github.com/annaboomsma/datingAppFeature/wiki/Proces)
+* [Wireflow/Sitemap](https://github.com/annaboomsma/datingAppFeature/wiki/Proces)
 * Static site
 * Linters
 
