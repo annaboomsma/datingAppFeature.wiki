@@ -22,7 +22,7 @@ Welcome to the datingAppFeature wiki!
 * [Moodboard](https://github.com/annaboomsma/datingAppFeature/wiki/Moodboard---Style-guide)
 * [Styleguide](https://github.com/annaboomsma/datingAppFeature/wiki/Moodboard---Style-guide)
 
-## third week:
+## Third week:
 ### Project-tech
 * Wireframe
 * Wireflow/sitemap
@@ -36,3 +36,6 @@ Welcome to the datingAppFeature wiki!
 * [Code principles research](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
 * Codeplan
 
+### Back-end
+* In class
+* Homework???
