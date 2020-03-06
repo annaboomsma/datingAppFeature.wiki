@@ -10,6 +10,7 @@ Welcome to the datingAppFeature wiki!
 ### Back-end
 * In class
 * HOMEWORK
+
 ### Front-end
 * [In class - Breakdown and Workload](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end)
 * Articles - Chapters 13 and 14
@@ -35,6 +36,20 @@ Welcome to the datingAppFeature wiki!
 * [Progressive disclosure ](https://github.com/annaboomsma/datingAppFeature/wiki/Explained)
 * [Code principles research](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
 * [Codeplan](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end)
+
+### Back-end
+* In class
+* Homework???
+
+## Fourth week
+
+### Project tech
+* Looping
+* Higher Order functions
+
+### Front-end
+* Artikelen
+* static website
 
 ### Back-end
 * In class
