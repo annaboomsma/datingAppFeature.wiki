@@ -49,7 +49,11 @@ Welcome to the datingAppFeature wiki!
 
 ### Front-end
 * Artikelen
+* Prototypes in Javascript
+* Hoisting
+* closures
 * static website
+
 
 ### Back-end
 * In class
