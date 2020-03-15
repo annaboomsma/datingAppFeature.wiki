@@ -79,7 +79,7 @@ Hoisting means that Javascript reads your code in order so make sure you write y
 
 # Friday
 
-On Friday I did some exercises.
+On Friday I did some [exercises](weet ik nog nietlol).
 
 
 
