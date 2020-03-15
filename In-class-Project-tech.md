@@ -11,7 +11,7 @@ We were told we were going to make a dating app in groups of 3.
 * It's the interface of the computer
 * A shell is the interface for the terminal on your computer. For mac the default shell is bash. You can change the looks of the bash but it's quite difficult.
 * In a command line you can write commands to your computer. This is how you write a command:
-![Command line](apdfh)
+![Command line](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/Schermafbeelding%202020-03-15%20om%2021.53.20.png)
 
 **A few commands**
 * ls = Show thins in this folder
