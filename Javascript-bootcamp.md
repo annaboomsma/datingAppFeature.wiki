@@ -43,6 +43,50 @@ Operators have interaction with the values <br>
 Example: 10 ++ <br>
 This operator will add 1 to in this case 10
 
+# Wednesday 
+**Browser and client**
+* Javascript runs in a browser
+* The browser is the client side (**Front-end**)
+* The script is server side (node.js) (**Back-end**)
+
+**Ecma script**
+* This is a document that explains Javascript
+* Every year there is released a new version
+* Es6 is the latest version
+
+**Const and let vs var**
+Const and let replaced var. 
+* Const is a variable that remains the same because this variable is not able to be changed later in the script.
+* Let is a variable that is variable so it's expected to be changed later in the script. 
+
+# Thursday 
+**Objects** <br>
+An object has multiple values for example a car has a name, is red, has 5 doors, is automatic or has manual transmission etc. this is how that would look in Javascript: <br>
+![example object](akdhg;)<br>
+But let's say a garage has multiple cars in it... In Javascript an object can consist out of multiple objects if you put them in an array. That would look like this: <br>
+![example object](akdhg;)<br>
+
+**Methods** <br>
+Methods are functions you can add to an object. You can create these functions yourself but Javascript also has standard functions like .length and .log.
+
+**Scoping** <br>
+There are two types of scopes in Javascript 
+1. Global scope <br> This is when an object is in nothing so it does not have parents 
+2. Local scope <br> This is when an object is in another object.
+
+**Hoisting** <br>
+Hoisting means that Javascript reads your code in order so make sure you write your script in the write order. For example variables are always on top of your Javascript code.
+
+# Friday
+
+On Friday I did some exercises.
+
+
+
+
+
+
+
 
 
 
