@@ -1,6 +1,7 @@
 # Second week
 In the first lesson we created a server and talked about what back-end is and how it works.
 <br>
+<br>
 **HTTP**
 * Hyper Transfer Protocol
 * Request files
