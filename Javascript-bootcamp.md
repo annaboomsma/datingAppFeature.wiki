@@ -29,18 +29,18 @@ The first day of the bootcamp started with A kick-off lecture given by Denny.
 * This also created Node.js
 
 **Values** <br>
-Normally the computer language exists out of 1 and 0 but with computer languages we make it so we can read this language and even write this language.
-* A value consists out of bits.
-![Explaining bits](adgadg)
+Normally the computer language exists out of 1 and 0 but with computer languages we make it so we can read this language and even write this language. <br>
+* A value consists out of bits. <br>
+![Explaining bits](adgadg) <br>
 There are a few types of bits in Javascript:
 1. Number
 2. Booleans
 3. Strings
 4. Undefined
 
-**Operators**
-Operators have interaction with the values
-Example: 10 ++ 
+**Operators** <br>
+Operators have interaction with the values <br>
+Example: 10 ++ <br>
 This operator will add 1 to in this case 10
 
 
