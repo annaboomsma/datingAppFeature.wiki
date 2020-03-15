@@ -26,7 +26,6 @@ Welcome to the datingAppFeature wiki!
 * [In class - HTML breakdown and Workload](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end)
 * [Progressive enhancement](https://github.com/annaboomsma/datingAppFeature/wiki/Explained)
 * [Progressive disclosure ](https://github.com/annaboomsma/datingAppFeature/wiki/Explained)
-* Exercise - Elements by tag name
 * Articles - Chapters 13 and 14
 
 
@@ -39,8 +38,6 @@ Welcome to the datingAppFeature wiki!
 * In class
 
 ### Front-end
-* Artikelen - Chapters 15 and 18
-* Exercise - Mouse trail
 * [Code principles research](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
 * [Codeplan](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end)
 
@@ -48,7 +45,6 @@ Welcome to the datingAppFeature wiki!
 * In class
 * Query
 * Templating
-* Homework???
 
 ## Fourth week
 
@@ -59,13 +55,11 @@ Welcome to the datingAppFeature wiki!
 
 
 ### Front-end
-* Artikelen
 * static website
 
 ### Back-end
 * In class
 * Input
-* Homework???
 
 ## Fifth week
 
@@ -77,7 +71,6 @@ Welcome to the datingAppFeature wiki!
 * Connect
 * Storage
 * Session
-* Homework???
 
 ### Front-end
 * Prototypes in Javascript
