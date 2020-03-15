@@ -28,7 +28,7 @@ The first day of the bootcamp started with A kick-off lecture given by Denny.
 * This created interaction in web
 * This also created Node.js
 
-**Values**
+**Values** <br>
 Normally the computer language exists out of 1 and 0 but with computer languages we make it so we can read this language and even write this language.
 * A value consists out of bits.
 ![Explaining bits](adgadg)
