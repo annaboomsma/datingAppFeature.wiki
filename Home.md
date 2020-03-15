@@ -8,14 +8,14 @@ Welcome to the datingAppFeature wiki!
 * [Research](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
 * [Moodboard](https://github.com/annaboomsma/datingAppFeature/wiki/Moodboard---Style-guide)
 * [Styleguide](https://github.com/annaboomsma/datingAppFeature/wiki/Moodboard---Style-guide)
-* In class
+* [In class](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Project-tech)
 
 ## Second week:
 ### Project-tech
 * [Jobstories](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end)
 * [Wireframe](https://github.com/annaboomsma/datingAppFeature/wiki/Proces)
 * [Wireflow/Sitemap](https://github.com/annaboomsma/datingAppFeature/wiki/Proces)
-* In class
+* [In class](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Project-tech)
 
 ### Back-end
 * In class
