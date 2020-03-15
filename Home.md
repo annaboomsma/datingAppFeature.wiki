@@ -36,7 +36,7 @@ Welcome to the datingAppFeature wiki!
 
 ### Project-tech
 * Building the feature
-* Technical research
+* [Technical research](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
 * In class
 
 ### Front-end
