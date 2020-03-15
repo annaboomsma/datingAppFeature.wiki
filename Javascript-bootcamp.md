@@ -1,4 +1,4 @@
-# Kick-off
+# Monday
 The first day of the bootcamp started with A kick-off lecture given by Denny. 
 
 **Back-end**
@@ -11,3 +11,42 @@ The first day of the bootcamp started with A kick-off lecture given by Denny.
 * We are also expected to make all our code semantically correct. 
 
 **Project tech**
+* The assignment is to make one feature of a dating app 
+* You work on that feature in all lessons.
+* You will make the Front and Back -end of the feature.
+* Later you will combine the features with two classmates and that will make the dating-app.
+
+**Communication**
+* There are three ways of contact this project.
+1. Github - For lesson information and deliverables 
+2. Slack - For questions
+3. Brightspace - The regular things
+
+# Tuesday 
+**Brendan Eich**
+* Invented Javascript in 1995
+* This created interaction in web
+* This also created Node.js
+
+**Values**
+Normally the computer language exists out of 1 and 0 but with computer languages we make it so we can read this language and even write this language.
+* A value consists out of bits.
+![Explaining bits](adgadg)
+There are a few types of bits in Javascript:
+1. Number
+2. Booleans
+3. Strings
+4. Undefined
+
+**Operators**
+Operators have interaction with the values
+Example: 10 ++ 
+This operator will add 1 to in this case 10
+
+
+
+
+
+
+
+
