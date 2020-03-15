@@ -58,13 +58,14 @@ This operator will add 1 to in this case 10
 Const and let replaced var. 
 * Const is a variable that remains the same because this variable is not able to be changed later in the script.
 * Let is a variable that is variable so it's expected to be changed later in the script. 
+Example: ![const let var](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/Schermafbeelding%202020-03-15%20om%2013.47.15.png)
 
 # Thursday 
 **Objects** <br>
 An object has multiple values for example a car has a name, is red, has 5 doors, is automatic or has manual transmission etc. this is how that would look in Javascript: <br>
-![example object](akdhg;)<br>
+![example object](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/Schermafbeelding%202020-03-15%20om%2014.25.12.png)<br>
 But let's say a garage has multiple cars in it... In Javascript an object can consist out of multiple objects if you put them in an array. That would look like this: <br>
-![example object](akdhg;)<br>
+![example object](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/Schermafbeelding%202020-03-15%20om%2014.27.14.png)<br>
 
 **Methods** <br>
 Methods are functions you can add to an object. You can create these functions yourself but Javascript also has standard functions like .length and .log.
