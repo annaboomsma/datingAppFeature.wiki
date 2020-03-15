@@ -23,5 +23,12 @@ We were told we were going to make a dating app in groups of 3.
 * pwd = shows your path
 * sudo = super user do = you can do anything
 
+# Fourth week
+**Coding standards**
+* Why should you use coding standards? Well it's  easier to read not only for you but also for people you work with or want to look at your code. Also finding bugs in your code will be easier. 
+* You can find the coding standards I personally think are most important right [here](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
 
+**Linters**
+* Linters will check your code before saving it
+* You can check my research on linters right [here](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
 
