@@ -18,10 +18,9 @@ Welcome to the datingAppFeature wiki!
 * [In class](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Project-tech)
 
 ### Back-end
-* In class
+* [In class](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Back-end)
 * Package
 * Serve
-* HOMEWORK
 
 ### Front-end
 * [In class - HTML breakdown and Workload](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end)
