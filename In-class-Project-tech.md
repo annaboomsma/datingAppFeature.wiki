@@ -5,6 +5,14 @@ We were told we were going to make a dating app in groups of 3.
 * It should be multi user that means there are multiple users with different rights.
 * We also learned about how we should write our process. We learned about the wiki on your github.
 
+# Second week
+**Command line** <br>
+* The terminal is an example of a command line
+* It's the interface of the computer
+* A shell is the interface for the terminal on your computer. For mac the default shell is bash. You can change the looks of the bash but it's quite difficult.
+* In a command line you can write commands to your computer. This is how you write a command:
+![Command line](apdfh)
+
 **Commands in terminal**
 * ls = Show thins in this folder
 * cd -name folder- = open this folder or file
@@ -14,15 +22,6 @@ We were told we were going to make a dating app in groups of 3.
 * mkdir = make folder
 * pwd = shows your path
 * sudo = super user do = you can do anything
-
-# Second week
-**Command line** <br>
-* The terminal is an example of a command line
-* It's the interface of the computer
-* A shell is the interface for the terminal on your computer. For mac the default shell is bash. You can change the looks of the bash but it's quite difficult.
-* In a command line you can write commands to your computer. This is how you write a command:
-![Command line](apdfh)
-
 
 
 
