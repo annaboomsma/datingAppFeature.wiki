@@ -31,7 +31,7 @@ The first day of the bootcamp started with A kick-off lecture given by Denny.
 **Values** <br>
 Normally the computer language exists out of 1 and 0 but with computer languages we make it so we can read this language and even write this language. <br>
 * A value consists out of bits. <br>
-![Explaining bits](adgadg) <br>
+![Explaining bits](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/Schermafbeelding%202020-03-15%20om%2013.27.11.png) <br>
 There are a few types of bits in Javascript:
 1. Number
 2. Booleans
