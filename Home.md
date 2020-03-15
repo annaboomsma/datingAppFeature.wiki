@@ -2,9 +2,7 @@ Welcome to the datingAppFeature wiki!
 
 ## First week:
 ### Javascript bootcamp
-* Lessons
-* Articles
-* Practises
+* [notes](https://github.com/annaboomsma/datingAppFeature/wiki/Javascript-bootcamp)
 
 ### Project-tech
 * [Research](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
