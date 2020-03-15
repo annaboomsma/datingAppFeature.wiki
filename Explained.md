@@ -6,3 +6,14 @@ If you want to know how I used progressive enhancement in my feature check my [h
 You can use progressive disclosure to help maintain the focus of your user by showing them parts of the information on a page. For example you can only show the part of the form relevant for the user. If you show the whole form they might think it's too much work and stop. <br>
 <br>
 If you want to know how I used progressive disclosure in my feature check my [https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end](codeplan)
+
+# Javascript prototypes
+
+
+# Higher order functions
+
+# Looping
+
+# Hoisting
+
+# Closures 
