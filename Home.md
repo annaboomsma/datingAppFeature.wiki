@@ -26,8 +26,7 @@ Welcome to the datingAppFeature wiki!
 * [In class - HTML breakdown and Workload](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end)
 * [Progressive enhancement](https://github.com/annaboomsma/datingAppFeature/wiki/Explained)
 * [Progressive disclosure ](https://github.com/annaboomsma/datingAppFeature/wiki/Explained)
-* Articles - Chapters 13 and 14
-
+* [Articles - Chapters 13 and 14](https://github.com/annaboomsma/datingAppFeature/wiki/Article-summaries-Frontend)
 
 
 ## Third week:
