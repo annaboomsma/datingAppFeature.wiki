@@ -13,7 +13,7 @@ We were told we were going to make a dating app in groups of 3.
 * In a command line you can write commands to your computer. This is how you write a command:
 ![Command line](apdfh)
 
-**Commands in terminal**
+**A few commands**
 * ls = Show thins in this folder
 * cd -name folder- = open this folder or file
 * cd ../ = go back
