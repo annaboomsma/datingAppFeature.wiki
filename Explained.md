@@ -8,9 +8,21 @@ You can use progressive disclosure to help maintain the focus of your user by sh
 If you want to know how I used progressive disclosure in my feature check my [https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end](codeplan)
 
 # Javascript prototypes
-
+Every element (objects, functions, array, etc.) in Javascript automatically has __proto__ methods. We can use those methods like this: <br>
+`element.length`
 
 # Higher order functions
+A higher order function is a function that returns another function or takes a function as an argument. <br>
+Examples:
+`let random = function(){
+    return Math.random()
+}` This is a higher order function that returns another function
+`let random = function(function multiply(x,y){
+     return x*y
+){
+    
+}`This is a higher order function with a function as a parameter.
+
 
 # Looping
 
