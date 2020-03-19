@@ -48,7 +48,7 @@ Welcome to the datingAppFeature wiki!
 ## Fourth week
 
 ### Project tech
-* Linters
+* [Linters](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
 * Looping
 * In class
 
@@ -63,7 +63,7 @@ Welcome to the datingAppFeature wiki!
 ## Fifth week
 
 ### Project tech
-* 
+* -
 
 ### Back-end
 * In class
