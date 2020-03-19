@@ -67,7 +67,6 @@ You have to install linters. ........
 * We want to be a save app
 
 
-`cd datingAppFeature`
 
 
 
