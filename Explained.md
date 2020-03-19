@@ -17,9 +17,8 @@ Examples:<br>
 `let random = function(){
     return Math.random()
 }` This is a higher order function that returns another function <br> 
-`let random = function(function multiply(x,y){
-     return x*y
-){something}` This is a higher order function with a function as a parameter. <br>
+`let random = function(function multiply(x,y){ 
+return x*y ){something}` This is a higher order function with a function as a parameter. <br>
 
 
 # Looping
@@ -33,10 +32,10 @@ The .map method creates a new array with the results of calling a function for e
 `var numbers = [65, 44, 12, 4];
 var newarray = numbers.map(myFunction)
 
-function myFunction(num) {
-  return num * 10;
-}` the function will return every number multiplied by 10 <br>
+function myFunction(num) { 
+return num * 10; }` the function will return every number multiplied by 10 <br>
 ## .filter
+The .filter method creates a new array with all the array elements that passed the test (given by the funtion)
 
 # Hoisting
 
