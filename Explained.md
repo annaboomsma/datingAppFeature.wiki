@@ -19,9 +19,7 @@ Examples:
 }` This is a higher order function that returns another function
 `let random = function(function multiply(x,y){
      return x*y
-){
-    
-}`This is a higher order function with a function as a parameter.
+){something}` This is a higher order function with a function as a parameter.
 
 
 # Looping
