@@ -28,12 +28,11 @@ There are a few types of looping in Javascript. Im going to explain:
 * .reduse
 
 ## .map
-The .map method creates a new array with the results of calling a function for every array element.
-`var numbers = [65, 44, 12, 4];
+The .map method creates a new array with the results of calling a function for every array element. <br>
+ `var numbers = [65, 44, 12, 4]; 
 var newarray = numbers.map(myFunction)
-
-function myFunction(num) { 
-return num * 10; }` the function will return every number multiplied by 10 <br>
+function myFunction(num) { return num * 10; }` 
+The function will return every number multiplied by 10 <br>
 ## .filter
 The .filter method creates a new array with all the array elements that passed the test (given by the funtion)
 
