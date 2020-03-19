@@ -22,8 +22,21 @@ Examples:<br>
 ){something}` This is a higher order function with a function as a parameter. <br>
 
 
-
 # Looping
+There are a few types of looping in Javascript. Im going to explain:
+* .map
+* .filter
+* .reduse
+
+## .map
+The .map method creates a new array with the results of calling a function for every array element.
+`var numbers = [65, 44, 12, 4];
+var newarray = numbers.map(myFunction)
+
+function myFunction(num) {
+  return num * 10;
+}` the function will return every number multiplied by 10 <br>
+## .filter
 
 # Hoisting
 
