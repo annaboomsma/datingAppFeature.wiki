@@ -34,7 +34,10 @@ var newarray = numbers.map(myFunction)
 function myFunction(num) { return num * 10; }` 
 The function will return every number multiplied by 10 <br>
 ## .filter
-The .filter method creates a new array with all the array elements that passed the test (given by the funtion)
+The .filter method creates a new array with all the array elements that passed the test (given by the funtion)<br>
+`var ages = [32, 33, 16, 40];
+function checkAdult(age) {
+  return age >= 18; }` This function will return an array with all the ages above or equivalent to 18
 
 # Hoisting
 
