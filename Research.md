@@ -53,6 +53,16 @@ To use this package you have to require it in your server.js like this: <br>
 * **Async** Async is a utility module which provides straight-forward, powerful functions for working with asynchronous JavaScript. Although originally designed for use with Node.js, it can also be used directly in the browser.
 
 ## VSC Extensions  
+To make VSC an even better code editor you can sort of customize your workspace with extensions. You can install these extensions in VSC. Most extensions you can use right away, but for some you have to include some code into your own code if so this information will be at the install page.
+
+**Popular VSC Extensions:** 
+* **Path Intellisence** This extension is especially great for developers who have so many folders. This package remembers the path your in. 
+* **Live Server** This package can show you the changes you're making live.
+* **Visual Studio Intellicode** This package is built for helping developers and programmers with smart code completion suggestions and has pre-built support for a wide array of programming languages. 
+* **Debugger for Chrome** This package provides a set of robust features which aim to enhance your daily workflow significantly.
+* **Bracket Pair Colorizer** This packages gives the pairs of brackets a different color from other brackets this makes it way easier to find the right or wrong brackets.
+
+
 
 # Linters research
 ## What are linters?
