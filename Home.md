@@ -34,7 +34,7 @@ Welcome to the datingAppFeature wiki!
 ### Project-tech
 * Building the feature
 * [Technical research](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
-* In class
+
 
 ### Front-end
 * [Code principles research](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
@@ -49,7 +49,7 @@ Welcome to the datingAppFeature wiki!
 
 ### Project tech
 * [Linters](https://github.com/annaboomsma/datingAppFeature/wiki/Research)
-* Looping
+* [Looping](https://github.com/annaboomsma/datingAppFeature/wiki/Explained)
 * In class
 
 
@@ -72,7 +72,7 @@ Welcome to the datingAppFeature wiki!
 * Session
 
 ### Front-end
-* Prototypes in Javascript
-* Higher Order functions
-* Hoisting
-* closures
+* [Prototypes in Javascript](https://github.com/annaboomsma/datingAppFeature/wiki/Explained)
+* [Higher order functions](https://github.com/annaboomsma/datingAppFeature/wiki/Explained)
+* [Hoisting](https://github.com/annaboomsma/datingAppFeature/wiki/Explained)
+* [Closures](https://github.com/annaboomsma/datingAppFeature/wiki/Explained)
