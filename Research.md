@@ -36,7 +36,23 @@ On bumble you can filter in two ways. You can filter the basic things like gende
 2. **Naming elements.** Give elements names that give meaning to the element. This makes it easier for you to read but it makes it easier for others to. 
 3. **Use a logical order.** Javascript reads your code in order make sure the code you write your code in the same order so it's not confusing.
 
-# Technical research ?????
+# Technical research
+## Packages / npm modules
+Npm is a company that manages Node packages. These packages are made by developers from all over the world. Because everyone can write a package. The packages will make your programming life easier. 
+**Installing a package**
+When you want to install a package write this in your terminal:
+`npm install <name package>`
+to use a package you have to require the package in your server.js to require the package write this code at the top of your code:
+`const <name package> = require('<name package>')`
+
+
+## VCS extensions 
+
+
+
+
+
+
 
 # Linters research
 ## What are linters?
@@ -53,7 +69,10 @@ A few linters:
 The most used linter is EsLint.
 
 ## How to use linters?
-You have to install linters. ........
+You have to install linters a linter from your choice. The most linter have quite similar install instructions but you should follow the starting guide from the linter you have chosen to prevent problems. 
+
+You can make your own rules the linter has to follow, for example you can say that all the lines code you write have to end with ; so when you forget to end a line with a ; the linter tells you you did and it can even fix it with a lint.fix.
+If you don't want to write your own rules you can also install a config made by someone else. You have to install those config's as well. 
 
 # Requirement list
 ## User requirements:
