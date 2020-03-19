@@ -45,8 +45,12 @@ To install a package you write this in your terminal: <br>
 To use this package you have to require it in your server.js like this: <br>
 `const <name package> = require('<name package>')` <br>
 
-**Popular npm packages**
-
+**Popular npm packages:**
+* **Express** This package makes it quite easy to create a local server. It is the standard server framework for node.js
+* **Body-parser** Body-parser parses incoming request bodies in a middleware before your handlers, available under the req.body property.
+* **Lodash** Lodash makes JavaScript easier by taking the hassle out of working with arrays, numbers, objects, strings, etc. 
+* **Babel-core** Babel-core makes it possible to convert programming languages to other programming languages.
+* **Async** Async is a utility module which provides straight-forward, powerful functions for working with asynchronous JavaScript. Although originally designed for use with Node.js, it can also be used directly in the browser.
 
 ## VSC Extensions  
 
