@@ -36,36 +36,7 @@ On bumble you can filter in two ways. You can filter the basic things like gende
 2. **Naming elements.** Give elements names that give meaning to the element. This makes it easier for you to read but it makes it easier for others to. 
 3. **Use a logical order.** Javascript reads your code in order make sure the code you write your code in the same order so it's not confusing.
 
-# Technical research
-## Packages / npm modules
-Npm is a company that manages Node packages. These packages are made by developers from all over the world. Because everyone can write a package. The packages will make your programming life easier. <br>
-**Installing a package**<br>
-When you want to install a package write this in your terminal:<br>
-`npm install <name package>`<br>
-to use a package you have to require the package in your server.js to require the package write this code at the top of your code:<br>
-`const <name package> = require('<name package>')`<br>
-
-**Popular packages:** <br>
-* **Express** Express is a Node.js application that makes it quite easy to make a web application. It's the standard server framework for node.js
-* **Body-parser** It Parses incoming request bodies in a middleware before your handlers, available under the req.body property.
-* **Lodash** Lodash makes JavaScript easier by taking the hassle out of working with arrays, numbers, objects, strings, etc.
-* **Babel-core** This package can convert programming languages into other programming languages.
-* **Async** Async is a utility module which provides straight-forward, powerful functions for working with asynchronous JavaScript. Although originally designed for use with Node.js, it can also be used directly in the browser.
-
-## VSC extensions 
-To make Visual Studio Code an even better working environment you can install extensions. These extensions will most off the time make your time more efficient and will help you make your code clean and problem free. 
-Installing extensions is quite easy. You look for a extension in vsc and click on install sometimes there are a few more steps but for most extensions that's it. For some extensions you have to include certain parts of code in your code but if that's needed it will tell you on it's install page.
-
-*Popular extensions:** <br>
-
-* **Path Intellisence** This is a extension that helps your productivity. Because it will remember the path name for you so when you work with a complicated map structure you wont get lost.
-* **Live Server** This extension will show you live changes. 
-* ** Visual Studio Intellicode** This extension is built for helping developers and programmers with smart code completion suggestions and has pre-built support for a wide array of programming languages.
-* ** Bracket Pair Colorizer ** This extension will give pairs of brackets the same color so you can always find the brackets that aren't right.
-* ** Code Spell Checker ** The Code Spell Checker is a great extension that makes it easy to maintain professional codebases. It is a must to remove spelling errors as much as possible if you’re working on high-quality products. 
-
-
-
+# Technical research ?????
 
 # Linters research
 ## What are linters?
@@ -82,10 +53,7 @@ A few linters:
 The most used linter is EsLint.
 
 ## How to use linters?
-You have to install linters a linter from your choice. The most linter have quite similar install instructions but you should follow the starting guide from the linter you have chosen to prevent problems. 
-
-You can make your own rules the linter has to follow, for example you can say that all the lines code you write have to end with ; so when you forget to end a line with a ; the linter tells you you did and it can even fix it with a lint.fix.
-If you don't want to write your own rules you can also install a config made by someone else. You have to install those config's as well. 
+You have to install linters. ........
 
 # Requirement list
 ## User requirements:
@@ -99,7 +67,7 @@ If you don't want to write your own rules you can also install a config made by 
 * We want to be a save app
 
 
-
+`cd datingAppFeature`
 
 
 
