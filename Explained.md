@@ -13,13 +13,14 @@ Every element (objects, functions, array, etc.) in Javascript automatically has 
 
 # Higher order functions
 A higher order function is a function that returns another function or takes a function as an argument. <br>
-Examples:
+Examples:<br>
 `let random = function(){
     return Math.random()
-}` This is a higher order function that returns another function
+}` This is a higher order function that returns another function <br> 
 `let random = function(function multiply(x,y){
      return x*y
-){something}` This is a higher order function with a function as a parameter.
+){something}` This is a higher order function with a function as a parameter. <br>
+
 
 
 # Looping
