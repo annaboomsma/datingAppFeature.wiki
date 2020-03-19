@@ -38,13 +38,19 @@ On bumble you can filter in two ways. You can filter the basic things like gende
 
 # Technical research
 ## Packages / npm modules
-Npm is a company that manages Node packages. These packages are made by developers from all over the world. Because everyone can write a package. The packages will make your programming life easier. 
-**Installing a package**
-When you want to install a package write this in your terminal:
-`npm install <name package>`
-to use a package you have to require the package in your server.js to require the package write this code at the top of your code:
-`const <name package> = require('<name package>')`
+Npm is a company that manages Node packages. These packages are made by developers from all over the world. Because everyone can write a package. The packages will make your programming life easier. <br>
+**Installing a package**<br>
+When you want to install a package write this in your terminal:<br>
+`npm install <name package>`<br>
+to use a package you have to require the package in your server.js to require the package write this code at the top of your code:<br>
+`const <name package> = require('<name package>')`<br>
 
+**Popular packages:** <br>
+* **Express** Express is a Node.js application that makes it quite easy to make a web application. It's the standard server framework for node.js
+* **Body-parser** It Parses incoming request bodies in a middleware before your handlers, available under the req.body property.
+* **Lodash** Lodash makes JavaScript easier by taking the hassle out of working with arrays, numbers, objects, strings, etc.
+* **Babel-core** This package can convert programming languages into other programming languages.
+* **Async** Async is a utility module which provides straight-forward, powerful functions for working with asynchronous JavaScript. Although originally designed for use with Node.js, it can also be used directly in the browser.
 
 ## VCS extensions 
 
