@@ -52,10 +52,17 @@ to use a package you have to require the package in your server.js to require th
 * **Babel-core** This package can convert programming languages into other programming languages.
 * **Async** Async is a utility module which provides straight-forward, powerful functions for working with asynchronous JavaScript. Although originally designed for use with Node.js, it can also be used directly in the browser.
 
-## VCS extensions 
+## VSC extensions 
+To make Visual Studio Code an even better working environment you can install extensions. These extensions will most off the time make your time more efficient and will help you make your code clean and problem free. 
+Installing extensions is quite easy. You look for a extension in vsc and click on install sometimes there are a few more steps but for most extensions that's it. For some extensions you have to include certain parts of code in your code but if that's needed it will tell you on it's install page.
 
+*Popular extensions:** <br>
 
-
+* **Path Intellisence** This is a extension that helps your productivity. Because it will remember the path name for you so when you work with a complicated map structure you wont get lost.
+* **Live Server** This extension will show you live changes. 
+* ** Visual Studio Intellicode** This extension is built for helping developers and programmers with smart code completion suggestions and has pre-built support for a wide array of programming languages.
+* ** Bracket Pair Colorizer ** This extension will give pairs of brackets the same color so you can always find the brackets that aren't right.
+* ** Code Spell Checker ** The Code Spell Checker is a great extension that makes it easy to maintain professional codebases. It is a must to remove spelling errors as much as possible if you’re working on high-quality products. 
 
 
 
