@@ -25,7 +25,7 @@ return x*y ){something}` This is a higher order function with a function as a pa
 There are a few types of looping in Javascript. Im going to explain:
 * .map
 * .filter
-* .reduse
+* .reduce
 
 ## .map
 The .map method creates a new array with the results of calling a function for every array element. <br>
@@ -38,7 +38,18 @@ The .filter method creates a new array with all the array elements that passed t
 `var ages = [32, 33, 16, 40];
 function checkAdult(age) {
   return age >= 18; }` This function will return an array with all the ages above or equivalent to 18
+## .reduce
+The .reduce method reduces the array to a single value
 
 # Hoisting
 
 # Closures 
+This means that if a function is in another function the inner function still has access to the information in the outer function. But the outer function does not have access to the inner function's information. <br>
+`var pet = function(name) {   // The outer function defines a variable called "name"
+  var getName = function() {
+    return name;             // The inner function has access to the "name" variable of the outer 
+                             //function
+  }
+  return getName;            // Return the inner function, thereby exposing it to outer scopes
+}
+myPet = pet('Vivie');`
