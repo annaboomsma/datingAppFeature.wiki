@@ -47,6 +47,12 @@ function checkAdult(age) {
 ## .reduce
 The .reduce method reduces the array to a single value
 
+# Scope
+
+# Execution context
+
+
+
 # Hoisting
 Hoisting is Javascripts default behavior of moving all declarations on the top of the current scope. Javascript has to phases it goes trough:
 1. **Creation phase** During this phase Javascript reads your code and makes memory for the variables and functions in your code.  
