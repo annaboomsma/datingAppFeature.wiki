@@ -49,9 +49,15 @@ The .reduce method reduces the array to a single value
 
 # Scope
 
-# Execution context
+# Execution Context (EC)
+The execution context is the environment in which the Javascript code is executed. 
+## This
+## Global EC
+This is the default context in which the code start's it's execution when the file loads in the browser. All the code that's not inside a function or an object is global example: <br>
+HIER MOET EXAMPLE CODE 
 
-
+## Local EC
+## Window 
 
 # Hoisting
 Hoisting is Javascripts default behavior of moving all declarations on the top of the current scope. Javascript has to phases it goes trough:
