@@ -61,8 +61,9 @@ This is the default context in which the code start's it's execution when the fi
 example: <br>
 HIER MOET EXAMPLE CODE 
 
-## Function EC
- 
+## Functional EC
+The functional EC is the execution context created by Javascript when it finds an function call. So each function has it's own execution context. So you can have more than one functional execution context. All these contexts can use the information from the global execution context (This is because of [closures](sdgfag)
+
 
 # Hoisting
 Hoisting is Javascripts default behavior of moving all declarations on the top of the current scope. Javascript has to phases it goes trough:
