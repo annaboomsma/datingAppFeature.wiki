@@ -62,7 +62,7 @@ example: <br>
 HIER MOET EXAMPLE CODE 
 
 ## Functional EC
-The functional EC is the execution context created by Javascript when it finds an function call. So each function has it's own execution context. So you can have more than one functional execution context. All these contexts can use the information from the global execution context (This is because of [closures](sdgfag)
+The functional EC is the execution context created by Javascript when it finds an function call. So each function has it's own execution context. So you can have more than one functional execution context. All these contexts can use the information from the global execution context (This is because of [closures](https://github.com/annaboomsma/datingAppFeature/wiki/Front-end-explained#closures). 
 
 
 # Hoisting
