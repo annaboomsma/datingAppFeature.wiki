@@ -2,7 +2,7 @@
 Your application should work on every device even a computer with a browser that can only run HTML but also in mobile browsers or on tablets. So progressive enhancement means that you start with the most important content on your page (HTML) make sure this works and looks clean. Then you add nuanced and technically rigorous layers of presentation on top of that (CSS and Javascript). So with all the layers the ux is at it's  best but even without all those layers you can still use the application. <br>
 <br>
 I used progressive enhancement in my the form you can see on the first screen the form is working just fine with HTML only. But to make the experience better I added some css (second screen) to make the form more user friendly and to make it look nice. The form has gotten quite long if you only use CSS so to maintain the focus of the user I'm going to add progressive disclosure with Javascript (third screen). 
-![progressive enhancement](zfg)
+![progressive enhancement](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/progressive%20enhancement%20.png)
 
 If you want to know how I used progressive enhancement in my feature in more detail check my [codeplan](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end) or my [front-end github](asdg)
 # Progressive disclosure 
