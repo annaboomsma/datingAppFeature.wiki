@@ -10,7 +10,7 @@ You can use progressive disclosure to help maintain the focus of your user by sh
 <br>
 I used progressive disclosure in my filter form. Because it's quite a long form  the user has to fill in (first screen). I wanted them to maintain there focus so I made the form so they can fill it in step by step with the use of Javascript (second screen).
 
-![progressive disclosure](zfg)
+![progressive disclosure](https://github.com/annaboomsma/datingAppFeature/blob/master/documentatie/images/disclosure.png)
 If you want to know how I used  disclosure enhancement in my feature in more detail check my [codeplan](https://github.com/annaboomsma/datingAppFeature/wiki/In-class-Front-end) or my [front-end github](asdg)
 
 # Javascript prototypes
