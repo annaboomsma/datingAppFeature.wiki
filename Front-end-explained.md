@@ -55,7 +55,7 @@ The execution context is the environment in which the Javascript code is execute
 ## Global EC
 This is the default context in which the code start's it's execution when the file loads in the browser. The global EC is also called the global object. All the code that's not inside a function or an object is global. You can refer to the global object as:
 * **Global** This is the global object at any time. But you do not refer to the object in the browser
-* **Window ** The window is the global object in the browser
+* **Window** The window is the global object in the browser
 * **This** This always refers the the element it's placed in. So when you put it in global scope you can refer tho the window which is the global object in the browser. <br>
  
 example: <br>
