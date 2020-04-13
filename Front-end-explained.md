@@ -59,12 +59,33 @@ function checkAdult(age) {
 The .reduce method reduces the array to a single value
 
 # Scope
+A scope defines to what variables you have access to. In Javascript there are two kinds of scope.
+* **Global scope** When code is not in a function or in curly brackets it is in the global scope. If you created a variable in global scope you can use that variable anywhere in your code even in functions. This is possible because of [closures](https://github.com/annaboomsma/datingAppFeature/wiki/Front-end-explained#closures)). 
+```
+var name = "Anna";
+
+function greeting(){
+return "Hallo " + name
+};
+
+console.log(greeting); // Hallo Anna
+```
+* **Local scope** When code is in a function or in between curly brackets it is in local scope. If you created a variable in local scope it can only be used in a specific part of your code. That's why sometimes these variables are referred to as local variables. 
+```
+function greeting(){
+var name = "Anna"
+return "Hallo " + name
+}
+console.log(name); // undefined 
+console.log(greeting); // Hallo Anna
+
+```
 
 # Execution Context (EC)
 The execution context is the environment in which the Javascript code is executed. 
 
 ## Global EC
-This is the default context in which the code start's it's execution when the file loads in the browser. The global EC is also called the global object. All the code that's not inside a function or an object is global. You can refer to the global object as:
+This is the default context in which the code starts it's execution when the file loads in the browser. The global EC is also called the global object. All the code that's not inside a function or an object is global. You can refer to the global object as:
 * **Global** This is the global object at any time. But you do not refer to the object in the browser
 * **Window** The window is the global object in the browser
 * **This** This always refers the the element it's placed in. So when you put it in global scope you can refer tho the window which is the global object in the browser. <br>
