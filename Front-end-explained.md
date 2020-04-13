@@ -62,7 +62,9 @@ example: <br>
 HIER MOET EXAMPLE CODE 
 
 ## Functional EC
-The functional EC is the execution context created by Javascript when it finds an function call. So each function has it's own execution context. So you can have more than one functional execution context. All these contexts can use the information from the global execution context (This is because of [closures](https://github.com/annaboomsma/datingAppFeature/wiki/Front-end-explained#closures). 
+The functional EC is the execution context created by Javascript when it finds an function call. So each function has it's own execution context. So you can have more than one functional execution context. All these contexts can use the information from the global execution context (This is because of [closures](https://github.com/annaboomsma/datingAppFeature/wiki/Front-end-explained#closures)). <br>
+<br>
+source: [Medium.com](https://medium.com/@happymishra66/execution-context-in-javascript-319dd72e8e2c)
 
 
 # Hoisting
@@ -74,11 +76,13 @@ However in the creation phase Javascript will actually not save the assignment y
 
 # Closures 
 This means that if a function is in another function the inner function still has access to the information in the outer function. But the outer function does not have access to the inner function's information. <br>
-`var pet = function(name) {   // The outer function defines a variable called "name"
+`
+var pet = function(name) {   // The outer function defines a variable called "name"
   var getName = function() {
     return name;             // The inner function has access to the "name" variable of the outer 
                              //function
   }
   return getName;            // Return the inner function, thereby exposing it to outer scopes
 }
-myPet = pet('Vivie');`
+myPet = pet('Vivie');
+`
