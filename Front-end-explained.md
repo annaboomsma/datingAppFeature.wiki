@@ -76,13 +76,11 @@ However in the creation phase Javascript will actually not save the assignment y
 
 # Closures 
 This means that if a function is in another function the inner function still has access to the information in the outer function. But the outer function does not have access to the inner function's information. <br>
-`
-var pet = function(name) {   // The outer function defines a variable called "name"
+`    var pet = function(name) {   // The outer function defines a variable called "name"
   var getName = function() {
     return name;             // The inner function has access to the "name" variable of the outer 
                              //function
   }
   return getName;            // Return the inner function, thereby exposing it to outer scopes
 }
-myPet = pet('Vivie');
-`
+myPet = pet('Vivie');    `
