@@ -113,7 +113,7 @@ Hoisting is Javascripts default behavior of moving all declarations on the top o
 1. **Creation phase** During this phase Javascript reads your code and makes memory for the variables and functions in your code.  
 2. **Execution phase** In this phase Javascript executes the code. 
 <br>
-However in the creation phase Javascript will actually not save the assignment you give the variable. So it will make some memory ready for the variable but not his assignment. So the variable will get his assignment later in the Execution phase. This means if you use the variable before you assigned it this will cause trouble in your code. So f a developer doesn't understand hoisting, programs may contain bugs (errors). To avoid bugs, always declare all variables at the beginning of every scope. Since this is how JavaScript interprets the code, it is always a good rule.
+However in the creation phase Javascript will actually not save the assignment you give the variable. So it will make some memory ready for the variable but not his assignment. So the variable will get his assignment later in the Execution phase. This means if you use the variable before you assigned it this will cause trouble in your code. So f a developer doesn't understand hoisting, programs may contain bugs (errors). To avoid bugs, always declare all variables at the beginning of every [scope](lakjsdfgh). Since this is how JavaScript interprets the code, it is always a good rule.
 
 # Closures 
 This means that if a function is in another function the inner function still has access to the information in the outer function. But the outer function does not have access to the inner function's information. <br>
