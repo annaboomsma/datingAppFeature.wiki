@@ -90,12 +90,21 @@ This is the default context in which the code starts it's execution when the fil
 * **Window** The window is the global object in the browser
 * **This** This always refers the the element it's placed in. So when you put it in global scope you can refer tho the window which is the global object in the browser. <br>
  
-example: <br>
-HIER MOET EXAMPLE CODE 
+
 
 ## Functional EC
 The functional EC is the execution context created by Javascript when it finds an function call. So each function has it's own execution context. So you can have more than one functional execution context. All these contexts can use the information from the global execution context (This is because of [closures](https://github.com/annaboomsma/datingAppFeature/wiki/Front-end-explained#closures)). <br>
 <br>
+example: <br>
+``` 
+var name = "Anna"; // Global EC
+
+function greeting(){
+var name = "Anna" // Functional EC
+return "Hallo " + name
+}
+```
+
 source: [Medium.com](https://medium.com/@happymishra66/execution-context-in-javascript-319dd72e8e2c)
 
 
