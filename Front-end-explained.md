@@ -20,11 +20,13 @@ Every element (objects, functions, array, etc.) in Javascript automatically has 
 # Higher order functions
 A higher order function is a function that returns another function or takes a function as an argument. <br>
 Examples:<br>
-`let random = function(){
+``` let random = function(){
     return Math.random()
-}` This is a higher order function that returns another function <br> 
-`let random = function(function multiply(x,y){ 
-return x*y ){something}` This is a higher order function with a function as a parameter. <br>
+} ```
+ This is a higher order function that returns another function <br> 
+```let random = function(function multiply(x,y){ 
+return x*y ){something}```
+ This is a higher order function with a function as a parameter. <br>
 
 
 # Looping
@@ -35,15 +37,16 @@ There are a few types of looping in Javascript. Im going to explain:
 
 ## .map
 The .map method creates a new array with the results of calling a function for every array element. <br>
- `var numbers = [65, 44, 12, 4]; 
+``` var numbers = [65, 44, 12, 4]; 
 var newarray = numbers.map(myFunction)
-function myFunction(num) { return num * 10; }` 
+function myFunction(num) { return num * 10; } 
 The function will return every number multiplied by 10 <br>
 ## .filter
 The .filter method creates a new array with all the array elements that passed the test (given by the funtion)<br>
-`var ages = [32, 33, 16, 40];
+```var ages = [32, 33, 16, 40];
 function checkAdult(age) {
-  return age >= 18; }` This function will return an array with all the ages above or equivalent to 18
+  return age >= 18; }
+ This function will return an array with all the ages above or equivalent to 18
 ## .reduce
 The .reduce method reduces the array to a single value
 
