@@ -83,4 +83,4 @@ This means that if a function is in another function the inner function still ha
   }
   return getName;            // Return the inner function, thereby exposing it to outer scopes
 }
-myPet = pet('Vivie');```
+myPet = pet('Vivie'); ```
