@@ -62,22 +62,22 @@ The .reduce method reduces the array to a single value
 A scope defines to what variables you have access to. In Javascript there are two kinds of scope.
 * **Global scope** When code is not in a function or in curly brackets it is in the global scope. If you created a variable in global scope you can use that variable anywhere in your code even in functions. This is possible because of [closures](https://github.com/annaboomsma/datingAppFeature/wiki/Front-end-explained#closures)). 
 ```
-var name = "Anna";
+var name = "Anna"
 
 function greeting(){
-return "Hallo " + name
-};
+    console.log("Hallo " + name)
+}
 
-console.log(greeting); // Hallo Anna
+greeting();
+
 ```
 * **Local scope** When code is in a function or in between curly brackets it is in local scope. If you created a variable in local scope it can only be used in a specific part of your code. That's why sometimes these variables are referred to as local variables. 
 ```
 function greeting(){
-var name = "Anna"
-return "Hallo " + name
+    var name = "Anna"
+    console.log("Hallo " + name)
 }
-console.log(name); // undefined 
-console.log(greeting); // Hallo Anna
+greeting();
 
 ```
 
