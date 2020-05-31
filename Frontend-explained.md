@@ -138,8 +138,9 @@ function petname(){
     print();
 }
 
-petname();  // this function will actually console log the name of the pet because the inner function has acces to the information in the outer function
+petname();  
 ```
+This function will actually console log the name of the pet because the inner function has acces to the information in the outer function
 ```
 function petname(){
     function namePet(){
@@ -150,7 +151,7 @@ function petname(){
     console.log(name)
 }
 
-petname();  // this function on the other hand will not print the name because it can't reach the information in the inner function
+petname(); 
 ```
-
+This function on the other hand will not print the name because it can't reach the information in the inner function.
 
