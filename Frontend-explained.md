@@ -129,11 +129,36 @@ var name = "Anna";
 
 # Closures 
 This means that if a function is in another function the inner function still has access to the information in the outer function. But the outer function does not have access to the inner function's information. <br>
-```var pet = function(name) {   // The outer function defines a variable called "name"
-  var getName = function() {
-    return name;             // The inner function has access to the "name" variable of the outer 
-                             //function
-  }
-  return getName;            // Return the inner function, thereby exposing it to outer scopes
+```
+function petname(){
+    var name = "jochem";
+    function print(){
+        console.log(name)
+    }
+    print();
 }
-myPet = pet('Vivie'); 
+
+petname();  // this function will actually console log the name of the pet because the inner function has acces to the information in the outer function
+```
+```
+function petname(){
+    var name = "jochem";
+    function print(){
+        console.log(name)
+    }
+    print();
+}
+
+petname();  // this function will actually console log the name of the pet because the inner function has acces to the information in the outer function
+```
+function petname(){
+    function namePet(){
+        var name ="joep"
+    }
+
+    namePet();
+    console.log(name)
+}
+
+petname();  // this function on the other hand will not print the name because it can't reach the information in the inner function
+
