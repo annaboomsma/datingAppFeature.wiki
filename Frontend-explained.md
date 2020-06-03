@@ -155,3 +155,6 @@ petname();
 ```
 This function on the other hand will not print the name because it can't reach the information in the inner function.
 
+# Bronnen
+
+
