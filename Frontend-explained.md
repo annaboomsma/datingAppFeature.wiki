@@ -90,7 +90,30 @@ This is the default context in which the code starts it's execution when the fil
 * **Window** The window is the global object in the browser
 * **This** This always refers the the element it's placed in. So when you put it in global scope you can refer tho the window which is the global object in the browser. <br>
  
+### This
+This refers to the object that is executing the current function. So when a function is a method (a function in an object) this refers to the object. When this is in a function that is global scoped this refers to the window of the browser. (Programming with Mosh, 2018, 03:15–05:21)
 
+```
+function showingThis(){
+    console.log(this)
+}
+
+showingThis();  
+
+// The console will show 'Window'
+```
+```
+const showingThisObject = {
+    car: "red",
+    showThis(){
+        console.log(this)
+    }
+}
+
+showingThisObject.showThis();
+
+// the console.log will show the object
+```
 
 ## Functional EC
 The functional EC is the execution context created by Javascript when it finds an function call. So each function has it's own execution context. So you can have more than one functional execution context. All these contexts can use the information from the global execution context (This is because of [closures](https://github.com/annaboomsma/datingAppFeature/wiki/Front-end-explained#closures)). <br>
