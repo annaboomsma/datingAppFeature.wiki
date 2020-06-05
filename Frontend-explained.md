@@ -179,5 +179,23 @@ petname();
 This function on the other hand will not print the name because it can't reach the information in the inner function.
 
 # Bronnen
-
+dcode. (2018). How to use Local Storage in JavaScript [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=k8yJCeuP6I8&t=788s <br>
+<br>
+Dev Ed. (2019). Simple Form Animation With Javascript Tutorial | HTML Forms | Learn Javascript [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=wc5k2AMPED0&t=1660s<br>
+<br>
+Just a moment... (z.d.). Geraadpleegd op 5 juni 2020, van https://codepen.io/bikeman01/pen/WxGbzj<br>
+<br>
+MDN Web Docs. (2020, 2 juni). Geraadpleegd op 3 juni 2020, van https://developer.mozilla.org/nl/<br>
+<br>
+Prieto, R. (2018, 25 augustus). Progressive Disclosure with CSS •. Geraadpleegd op 5 juni 2020, van https://www.silocreativo.com/en/progressive-disclosure-with-css/<br>
+<br>
+Programming with Mosh. (2018). JavaScript this Keyword [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=gvicrj31JOM<br>
+<br>
+Sandhu, S. (2020, 4 april). What is Hoisting in JavaScript? Geraadpleegd op 5 juni 2020, van https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1<br>
+<br>
+W3Schools Online Web Tutorials. (z.d.). Geraadpleegd op 5 juni 2020, van https://www.w3schools.com/<br>
+<br>
+What is the difference between scope and context in JavaScript. (2018, 28 februari). Geraadpleegd op 5 juni 2020, van https://blog.kevinchisholm.com/javascript/difference-between-scope-and-context/<br>
+<br>
+Witkowski, M. (2017, 6 september). The many faces of this in javascript. Geraadpleegd op 3 juni 2020, van https://blog.pragmatists.com/the-many-faces-of-this-in-javascript-5f8be40df52e<br>
 
